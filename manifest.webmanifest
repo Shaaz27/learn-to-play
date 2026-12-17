@@ -1,0 +1,17 @@
+{
+  "name": "Learn to play",
+  "short_name": "Learn to play",
+  "description": "Learn guitar, piano, violin, ukulele, drums and recorder with playable instruments, lessons, a metronome and ear training.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#5c0f22",
+  "theme_color": "#5c0f22",
+  "categories": ["education", "music"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
